@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{6CC9B052-1122-41CA-AF23-0BF3E44B37E7}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>WindowsFormsApp1</RootNamespace>
+    <AssemblyName>WindowsFormsApp1</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ENUMs\Enums.cs" />
+    <Compile Include="GameEntities\BulletEntity\Bullet.cs" />
+    <Compile Include="GameEntities\CharacterEntity\Characterbase.cs" />
+    <Compile Include="GameEntities\CharacterEntity\Enemy.cs" />
+    <Compile Include="GameEntities\CharacterEntity\ICharacter.cs" />
+    <Compile Include="GameEntities\CharacterEntity\Character.cs" />
+    <Compile Include="GameEntities\WeaponEntity\Gun.cs" />
+    <Compile Include="GameEntities\WeaponEntity\IWeapon.cs" />
+    <Compile Include="GameEntities\WeaponEntity\Knife.cs" />
+    <Compile Include="GameEntities\WeaponEntity\Weapon.cs" />
+    <Compile Include="GlobalVariables\GVariables.cs" />
+    <Compile Include="UI\GameInterface.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\GameInterface.Designer.cs">
+      <DependentUpon>GameInterface.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="UI\Pause.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UI\Pause.Designer.cs">
+      <DependentUpon>Pause.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Utilities\Utility.cs" />
+    <EmbeddedResource Include="UI\GameInterface.resx">
+      <DependentUpon>GameInterface.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="UI\Pause.resx">
+      <DependentUpon>Pause.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Images\Terrorist\1\Logo\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Images\Background\Background_desert.png" />
+    <Content Include="Images\Bullet\Bullet.png" />
+    <Content Include="Images\Soldier\Soldier_1\Attack.png" />
+    <Content Include="Images\Soldier\Soldier_1\Dead.png" />
+    <Content Include="Images\Soldier\Soldier_1\Explosion.png" />
+    <Content Include="Images\Soldier\Soldier_1\Grenade.png" />
+    <Content Include="Images\Soldier\Soldier_1\Hurt.png" />
+    <Content Include="Images\Soldier\Soldier_1\Idle.png" />
+    <Content Include="Images\Soldier\Soldier_1\Recharge.png" />
+    <Content Include="Images\Soldier\Soldier_1\Run.png" />
+    <Content Include="Images\Soldier\Soldier_1\Shot_1.png" />
+    <Content Include="Images\Soldier\Soldier_1\Shot_2.png" />
+    <Content Include="Images\Soldier\Soldier_1\Walk.png" />
+    <Content Include="Images\Soldier\Soldier_2\Attack.png" />
+    <Content Include="Images\Soldier\Soldier_2\Dead.png" />
+    <Content Include="Images\Soldier\Soldier_2\Grenade.png" />
+    <Content Include="Images\Soldier\Soldier_2\Hurt.png" />
+    <Content Include="Images\Soldier\Soldier_2\Idle.png" />
+    <Content Include="Images\Soldier\Soldier_2\Recharge.png" />
+    <Content Include="Images\Soldier\Soldier_2\Run.png" />
+    <Content Include="Images\Soldier\Soldier_2\Shot_1.png" />
+    <Content Include="Images\Soldier\Soldier_2\Shot_2.png" />
+    <Content Include="Images\Soldier\Soldier_2\Walk.png" />
+    <Content Include="Images\Terrorist\1\Attack1\1_terrorist_1_Attack1_000.png" />
+    <Content Include="Images\Terrorist\1\Attack1\1_terrorist_1_Attack1_001.png" />
+    <Content Include="Images\Terrorist\1\Attack1\1_terrorist_1_Attack1_002.png" />
+    <Content Include="Images\Terrorist\1\Attack1\1_terrorist_1_Attack1_003.png" />
+    <Content Include="Images\Terrorist\1\Attack1\1_terrorist_1_Attack1_004.png" />
+    <Content Include="Images\Terrorist\1\Attack1\1_terrorist_1_Attack1_005.png" />
+    <Content Include="Images\Terrorist\1\Attack2\1_terrorist_1_Attack2_000.png" />
+    <Content Include="Images\Terrorist\1\Attack2\1_terrorist_1_Attack2_001.png" />
+    <Content Include="Images\Terrorist\1\Attack2\1_terrorist_1_Attack2_002.png" />
+    <Content Include="Images\Terrorist\1\Attack2\1_terrorist_1_Attack2_003.png" />
+    <Content Include="Images\Terrorist\1\Attack3\1_terrorist_1_Attack3_000.png" />
+    <Content Include="Images\Terrorist\1\Attack3\1_terrorist_1_Attack3_001.png" />
+    <Content Include="Images\Terrorist\1\Attack3\1_terrorist_1_Attack3_002.png" />
+    <Content Include="Images\Terrorist\1\Attack3\1_terrorist_1_Attack3_003.png" />
+    <Content Include="Images\Terrorist\1\Attack3\1_terrorist_1_Attack3_004.png" />
+    <Content Include="Images\Terrorist\1\Attack3\1_terrorist_1_Attack3_005.png" />
+    <Content Include="Images\Terrorist\1\Attack4\1_terrorist_1_Attack4_000.png" />
+    <Content Include="Images\Terrorist\1\Attack4\1_terrorist_1_Attack4_001.png" />
+    <Content Include="Images\Terrorist\1\Attack4\1_terrorist_1_Attack4_002.png" />
+    <Content Include="Images\Terrorist\1\Attack4\1_terrorist_1_Attack4_003.png" />
+    <Content Include="Images\Terrorist\1\Attack4\1_terrorist_1_Attack4_004.png" />
+    <Content Include="Images\Terrorist\1\Attack4\1_terrorist_1_Attack4_005.png" />
+    <Content Include="Images\Terrorist\1\hurt\1_terrorist_1_Hurt_000.png" />
+    <Content Include="Images\Terrorist\1\hurt\1_terrorist_1_Hurt_001.png" />
+    <Content Include="Images\Terrorist\1\hurt\1_terrorist_1_Hurt_002.png" />
+    <Content Include="Images\Terrorist\1\hurt\1_terrorist_1_Hurt_003.png" />
+    <Content Include="Images\Terrorist\1\hurt\1_terrorist_1_Hurt_004.png" />
+    <Content Include="Images\Terrorist\1\hurt\1_terrorist_1_Hurt_005.png" />
+    <Content Include="Images\Terrorist\1\hurt\1_terrorist_1_Hurt_006.png" />
+    <Content Include="Images\Terrorist\1\hurt\1_terrorist_1_Hurt_007.png" />
+    <Content Include="Images\Terrorist\1\hurt\1_terrorist_1_Hurt_008.png" />
+    <Content Include="Images\Terrorist\1\idle\1_terrorist_1_Idle_000.png" />
+    <Content Include="Images\Terrorist\1\idle\1_terrorist_1_Idle_001.png" />
+    <Content Include="Images\Terrorist\1\idle\1_terrorist_1_Idle_002.png" />
+    <Content Include="Images\Terrorist\1\idle\1_terrorist_1_Idle_003.png" />
+    <Content Include="Images\Terrorist\1\idle\1_terrorist_1_Idle_004.png" />
+    <Content Include="Images\Terrorist\1\idle\1_terrorist_1_Idle_005.png" />
+    <Content Include="Images\Terrorist\1\idle\1_terrorist_1_Idle_006.png" />
+    <Content Include="Images\Terrorist\1\idle\1_terrorist_1_Idle_007.png" />
+    <Content Include="Images\Terrorist\1\jump\1_terrorist_1_Jump_000.png" />
+    <Content Include="Images\Terrorist\1\jump\1_terrorist_1_Jump_001.png" />
+    <Content Include="Images\Terrorist\1\jump\1_terrorist_1_Jump_002.png" />
+    <Content Include="Images\Terrorist\1\jump\1_terrorist_1_Jump_003.png" />
+    <Content Include="Images\Terrorist\1\jump\1_terrorist_1_Jump_004.png" />
+    <Content Include="Images\Terrorist\1\jump\1_terrorist_1_Jump_005.png" />
+    <Content Include="Images\Terrorist\1\jump\1_terrorist_1_Jump_006.png" />
+    <Content Include="Images\Terrorist\1\jump\1_terrorist_1_Jump_007.png" />
+    <Content Include="Images\Terrorist\1\run\1_terrorist_1_Run_000.png" />
+    <Content Include="Images\Terrorist\1\run\1_terrorist_1_Run_001.png" />
+    <Content Include="Images\Terrorist\1\run\1_terrorist_1_Run_002.png" />
+    <Content Include="Images\Terrorist\1\run\1_terrorist_1_Run_003.png" />
+    <Content Include="Images\Terrorist\1\run\1_terrorist_1_Run_004.png" />
+    <Content Include="Images\Terrorist\1\run\1_terrorist_1_Run_005.png" />
+    <Content Include="Images\Terrorist\1\walk\1_terrorist_1_Walk_000.png" />
+    <Content Include="Images\Terrorist\1\walk\1_terrorist_1_Walk_001.png" />
+    <Content Include="Images\Terrorist\1\walk\1_terrorist_1_Walk_002.png" />
+    <Content Include="Images\Terrorist\1\walk\1_terrorist_1_Walk_003.png" />
+    <Content Include="Images\Terrorist\1\walk\1_terrorist_1_Walk_004.png" />
+    <Content Include="Images\Terrorist\1\walk\1_terrorist_1_Walk_005.png" />
+    <Content Include="Images\Terrorist\1\walk\1_terrorist_1_Walk_006.png" />
+    <Content Include="Images\Terrorist\1\walk\1_terrorist_1_Walk_007.png" />
+    <Content Include="Images\Terrorist\2\Attack1\2_terrorist_2_Attack1_000.png" />
+    <Content Include="Images\Terrorist\2\Attack1\2_terrorist_2_Attack1_001.png" />
+    <Content Include="Images\Terrorist\2\Attack1\2_terrorist_2_Attack1_002.png" />
+    <Content Include="Images\Terrorist\2\Attack1\2_terrorist_2_Attack1_003.png" />
+    <Content Include="Images\Terrorist\2\Attack1\2_terrorist_2_Attack1_004.png" />
+    <Content Include="Images\Terrorist\2\Attack1\2_terrorist_2_Attack1_005.png" />
+    <Content Include="Images\Terrorist\2\Attack2\2_terrorist_2_Attack2_000.png" />
+    <Content Include="Images\Terrorist\2\Attack2\2_terrorist_2_Attack2_001.png" />
+    <Content Include="Images\Terrorist\2\Attack2\2_terrorist_2_Attack2_002.png" />
+    <Content Include="Images\Terrorist\2\Attack2\2_terrorist_2_Attack2_003.png" />
+    <Content Include="Images\Terrorist\2\Attack3\2_terrorist_2_Attack3_000.png" />
+    <Content Include="Images\Terrorist\2\Attack3\2_terrorist_2_Attack3_001.png" />
+    <Content Include="Images\Terrorist\2\Attack3\2_terrorist_2_Attack3_002.png" />
+    <Content Include="Images\Terrorist\2\Attack3\2_terrorist_2_Attack3_003.png" />
+    <Content Include="Images\Terrorist\2\Attack3\2_terrorist_2_Attack3_004.png" />
+    <Content Include="Images\Terrorist\2\Attack3\2_terrorist_2_Attack3_005.png" />
+    <Content Include="Images\Terrorist\2\Attack4\2_terrorist_2_Attack4_000.png" />
+    <Content Include="Images\Terrorist\2\Attack4\2_terrorist_2_Attack4_001.png" />
+    <Content Include="Images\Terrorist\2\Attack4\2_terrorist_2_Attack4_002.png" />
+    <Content Include="Images\Terrorist\2\Attack4\2_terrorist_2_Attack4_003.png" />
+    <Content Include="Images\Terrorist\2\Attack4\2_terrorist_2_Attack4_004.png" />
+    <Content Include="Images\Terrorist\2\Attack4\2_terrorist_2_Attack4_005.png" />
+    <Content Include="Images\Terrorist\2\hurt\2_terrorist_2_Hurt_000.png" />
+    <Content Include="Images\Terrorist\2\hurt\2_terrorist_2_Hurt_001.png" />
+    <Content Include="Images\Terrorist\2\hurt\2_terrorist_2_Hurt_002.png" />
+    <Content Include="Images\Terrorist\2\hurt\2_terrorist_2_Hurt_003.png" />
+    <Content Include="Images\Terrorist\2\hurt\2_terrorist_2_Hurt_004.png" />
+    <Content Include="Images\Terrorist\2\hurt\2_terrorist_2_Hurt_005.png" />
+    <Content Include="Images\Terrorist\2\hurt\2_terrorist_2_Hurt_006.png" />
+    <Content Include="Images\Terrorist\2\hurt\2_terrorist_2_Hurt_007.png" />
+    <Content Include="Images\Terrorist\2\hurt\2_terrorist_2_Hurt_008.png" />
+    <Content Include="Images\Terrorist\2\idle\2_terrorist_2_Idle_000.png" />
+    <Content Include="Images\Terrorist\2\idle\2_terrorist_2_Idle_001.png" />
+    <Content Include="Images\Terrorist\2\idle\2_terrorist_2_Idle_002.png" />
+    <Content Include="Images\Terrorist\2\idle\2_terrorist_2_Idle_003.png" />
+    <Content Include="Images\Terrorist\2\idle\2_terrorist_2_Idle_004.png" />
+    <Content Include="Images\Terrorist\2\idle\2_terrorist_2_Idle_005.png" />
+    <Content Include="Images\Terrorist\2\idle\2_terrorist_2_Idle_006.png" />
+    <Content Include="Images\Terrorist\2\idle\2_terrorist_2_Idle_007.png" />
+    <Content Include="Images\Terrorist\2\jump\2_terrorist_2_Jump_000.png" />
+    <Content Include="Images\Terrorist\2\jump\2_terrorist_2_Jump_001.png" />
+    <Content Include="Images\Terrorist\2\jump\2_terrorist_2_Jump_002.png" />
+    <Content Include="Images\Terrorist\2\jump\2_terrorist_2_Jump_003.png" />
+    <Content Include="Images\Terrorist\2\jump\2_terrorist_2_Jump_004.png" />
+    <Content Include="Images\Terrorist\2\jump\2_terrorist_2_Jump_005.png" />
+    <Content Include="Images\Terrorist\2\jump\2_terrorist_2_Jump_006.png" />
+    <Content Include="Images\Terrorist\2\jump\2_terrorist_2_Jump_007.png" />
+    <Content Include="Images\Terrorist\2\run\2_terrorist_2_Run_000.png" />
+    <Content Include="Images\Terrorist\2\run\2_terrorist_2_Run_001.png" />
+    <Content Include="Images\Terrorist\2\run\2_terrorist_2_Run_002.png" />
+    <Content Include="Images\Terrorist\2\run\2_terrorist_2_Run_003.png" />
+    <Content Include="Images\Terrorist\2\run\2_terrorist_2_Run_004.png" />
+    <Content Include="Images\Terrorist\2\run\2_terrorist_2_Run_005.png" />
+    <Content Include="Images\Terrorist\2\walk\2_terrorist_2_Walk_000.png" />
+    <Content Include="Images\Terrorist\2\walk\2_terrorist_2_Walk_001.png" />
+    <Content Include="Images\Terrorist\2\walk\2_terrorist_2_Walk_002.png" />
+    <Content Include="Images\Terrorist\2\walk\2_terrorist_2_Walk_003.png" />
+    <Content Include="Images\Terrorist\2\walk\2_terrorist_2_Walk_004.png" />
+    <Content Include="Images\Terrorist\2\walk\2_terrorist_2_Walk_005.png" />
+    <Content Include="Images\Terrorist\2\walk\2_terrorist_2_Walk_006.png" />
+    <Content Include="Images\Terrorist\2\walk\2_terrorist_2_Walk_007.png" />
+    <Content Include="Images\Terrorist\3\Attack1\3_terrorist_3_Attack1_000.png" />
+    <Content Include="Images\Terrorist\3\Attack1\3_terrorist_3_Attack1_001.png" />
+    <Content Include="Images\Terrorist\3\Attack1\3_terrorist_3_Attack1_002.png" />
+    <Content Include="Images\Terrorist\3\Attack1\3_terrorist_3_Attack1_003.png" />
+    <Content Include="Images\Terrorist\3\Attack1\3_terrorist_3_Attack1_004.png" />
+    <Content Include="Images\Terrorist\3\Attack1\3_terrorist_3_Attack1_005.png" />
+    <Content Include="Images\Terrorist\3\Attack2\3_terrorist_3_Attack2_000.png" />
+    <Content Include="Images\Terrorist\3\Attack2\3_terrorist_3_Attack2_001.png" />
+    <Content Include="Images\Terrorist\3\Attack2\3_terrorist_3_Attack2_002.png" />
+    <Content Include="Images\Terrorist\3\Attack2\3_terrorist_3_Attack2_003.png" />
+    <Content Include="Images\Terrorist\3\Attack3\3_terrorist_3_Attack3_000.png" />
+    <Content Include="Images\Terrorist\3\Attack3\3_terrorist_3_Attack3_001.png" />
+    <Content Include="Images\Terrorist\3\Attack3\3_terrorist_3_Attack3_002.png" />
+    <Content Include="Images\Terrorist\3\Attack3\3_terrorist_3_Attack3_003.png" />
+    <Content Include="Images\Terrorist\3\Attack3\3_terrorist_3_Attack3_004.png" />
+    <Content Include="Images\Terrorist\3\Attack3\3_terrorist_3_Attack3_005.png" />
+    <Content Include="Images\Terrorist\3\Attack4\3_terrorist_3_Attack4_000.png" />
+    <Content Include="Images\Terrorist\3\Attack4\3_terrorist_3_Attack4_001.png" />
+    <Content Include="Images\Terrorist\3\Attack4\3_terrorist_3_Attack4_002.png" />
+    <Content Include="Images\Terrorist\3\Attack4\3_terrorist_3_Attack4_003.png" />
+    <Content Include="Images\Terrorist\3\Attack4\3_terrorist_3_Attack4_004.png" />
+    <Content Include="Images\Terrorist\3\Attack4\3_terrorist_3_Attack4_005.png" />
+    <Content Include="Images\Terrorist\3\hurt\3_terrorist_3_Hurt_000.png" />
+    <Content Include="Images\Terrorist\3\hurt\3_terrorist_3_Hurt_001.png" />
+    <Content Include="Images\Terrorist\3\hurt\3_terrorist_3_Hurt_002.png" />
+    <Content Include="Images\Terrorist\3\hurt\3_terrorist_3_Hurt_003.png" />
+    <Content Include="Images\Terrorist\3\hurt\3_terrorist_3_Hurt_004.png" />
+    <Content Include="Images\Terrorist\3\hurt\3_terrorist_3_Hurt_005.png" />
+    <Content Include="Images\Terrorist\3\hurt\3_terrorist_3_Hurt_006.png" />
+    <Content Include="Images\Terrorist\3\hurt\3_terrorist_3_Hurt_007.png" />
+    <Content Include="Images\Terrorist\3\hurt\3_terrorist_3_Hurt_008.png" />
+    <Content Include="Images\Terrorist\3\idle\3_terrorist_3_Idle_000.png" />
+    <Content Include="Images\Terrorist\3\idle\3_terrorist_3_Idle_001.png" />
+    <Content Include="Images\Terrorist\3\idle\3_terrorist_3_Idle_002.png" />
+    <Content Include="Images\Terrorist\3\idle\3_terrorist_3_Idle_003.png" />
+    <Content Include="Images\Terrorist\3\idle\3_terrorist_3_Idle_004.png" />
+    <Content Include="Images\Terrorist\3\idle\3_terrorist_3_Idle_005.png" />
+    <Content Include="Images\Terrorist\3\idle\3_terrorist_3_Idle_006.png" />
+    <Content Include="Images\Terrorist\3\idle\3_terrorist_3_Idle_007.png" />
+    <Content Include="Images\Terrorist\3\jump\3_terrorist_3_Jump_000.png" />
+    <Content Include="Images\Terrorist\3\jump\3_terrorist_3_Jump_001.png" />
+    <Content Include="Images\Terrorist\3\jump\3_terrorist_3_Jump_002.png" />
+    <Content Include="Images\Terrorist\3\jump\3_terrorist_3_Jump_003.png" />
+    <Content Include="Images\Terrorist\3\jump\3_terrorist_3_Jump_004.png" />
+    <Content Include="Images\Terrorist\3\jump\3_terrorist_3_Jump_005.png" />
+    <Content Include="Images\Terrorist\3\jump\3_terrorist_3_Jump_006.png" />
+    <Content Include="Images\Terrorist\3\jump\3_terrorist_3_Jump_007.png" />
+    <Content Include="Images\Terrorist\3\run\3_terrorist_3_Run_000.png" />
+    <Content Include="Images\Terrorist\3\run\3_terrorist_3_Run_001.png" />
+    <Content Include="Images\Terrorist\3\run\3_terrorist_3_Run_002.png" />
+    <Content Include="Images\Terrorist\3\run\3_terrorist_3_Run_003.png" />
+    <Content Include="Images\Terrorist\3\run\3_terrorist_3_Run_004.png" />
+    <Content Include="Images\Terrorist\3\run\3_terrorist_3_Run_005.png" />
+    <Content Include="Images\Terrorist\3\walk\3_terrorist_3_Walk_000.png" />
+    <Content Include="Images\Terrorist\3\walk\3_terrorist_3_Walk_001.png" />
+    <Content Include="Images\Terrorist\3\walk\3_terrorist_3_Walk_002.png" />
+    <Content Include="Images\Terrorist\3\walk\3_terrorist_3_Walk_003.png" />
+    <Content Include="Images\Terrorist\3\walk\3_terrorist_3_Walk_004.png" />
+    <Content Include="Images\Terrorist\3\walk\3_terrorist_3_Walk_005.png" />
+    <Content Include="Images\Terrorist\3\walk\3_terrorist_3_Walk_006.png" />
+    <Content Include="Images\Terrorist\3\walk\3_terrorist_3_Walk_007.png" />
+    <Content Include="Sound\Fail Trumpet %28Sound FX%29.wav" />
+    <Content Include="Sound\gun-load-88938.wav" />
+    <Content Include="Sound\Gunshot Sound Effect.wav" />
+    <None Include="Images\Terrorist\png\1\idle\1_terrorist_1_Idle_007.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
